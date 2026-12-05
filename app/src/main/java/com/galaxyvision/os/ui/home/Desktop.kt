@@ -107,7 +107,6 @@ fun Desktop(os: OsState, ar: Boolean, onScreenSize: (Float, Float) -> Unit) {
     }
 }
 
-private fun Modifier.clip(RoundedCornerShape(16.dp)) = this.then(Modifier.background(Color.Transparent, RoundedCornerShape(16.dp)))
 
 @Composable
 private fun Backdrop(accent: Color) {
